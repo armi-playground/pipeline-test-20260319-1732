@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Item } from './types';
 
-const API_BASE = 'http://localhost:3001';
+const API_BASE = '';
 
 export function ItemsList() {
   const [items, setItems] = useState<Item[]>([]);

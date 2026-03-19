@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { HealthStatus } from './types';
 
-const API_BASE = 'http://localhost:3001';
+const API_BASE = '';
 
 export function HealthStatusIndicator() {
   const [health, setHealth] = useState<HealthStatus | null>(null);
